@@ -12,10 +12,10 @@
 
 ### Tools & Tech
 
-* **C# / .NET:** C#, ASP.NET Core, Entity Framework Core, xUnit
-* **Python:** Python, FastAPI, SQLAlchemy, Pydantic, Pytest
-* **Databases:** PostgreSQL, Redis, SQL
-* **Tools & Practices:** Docker, Git, Clean Architecture, REST API
+* **Python:** Python, FastAPI, SQLAlchemy, Alembic, Pydantic, Pytest
+* **C#/.NET:** C#, .NET, ASP.NET Core, Entity Framework Core, xUnit
+* **Databases:** PostgreSQL, SQL, Redis
+* **Infra & CI/CD:** Docker, Docker Compose, Git (GitFlow), GitHub Actions
 
 ### Contact
 
