@@ -1,8 +1,23 @@
-# Илья | .NET Backend Developer
+### Привет 👋
 
-## Tech Stack
-`C#` `.NET` `ASP.NET Core` `PostgreSQL` `SQL` `Entity Framework Core` `REST API` `Docker` `Docker Compose` `Git` `Clean Architecture` `xUnit` `Postman` `Swagger/OpenAPI` `JWT`
+Я Илья, backend-разработчик.
 
-## Key Project
-### [auction-system](https://github.com/jxhnsilver/auction-system)
-Монолитный backend онлайн-аукционов. Защита от race conditions (pessimistic locking), фоновые сервисы для закрытия/открытия торгов, нормализованная схема БД. Архитектура: Clean Architecture. Локальный запуск через Docker Compose. Доменный слой покрыт unit-тестами (xUnit).
+Занимаюсь разработкой серверной части, проектированием API и работой с базами данных. В работе ориентируюсь на прагматичный подход: стараюсь писать понятный код и строить архитектуру под реальные задачи, без лишнего усложнения ради галочки.
+
+Этот профиль — моя песочница для освоения новых технологий и развития инженерных навыков. Здесь я собираю пет-проекты с нуля: от проектирования схемы базы данных до настройки окружения и тестирования.
+
+Сейчас делаю основной фокус на расширение стека в сторону Python-бэкенда — выбрал FastAPI как отправную точку для изучения экосистемы и всегда открыт к новым технологиям и задачам.
+
+---
+
+### Tools & Tech
+
+* **C# / .NET:** C#, ASP.NET Core, Entity Framework Core, xUnit
+* **Python:** Python, FastAPI, SQLAlchemy, Pydantic, Pytest
+* **Databases:** PostgreSQL, Redis, SQL
+* **Tools & Practices:** Docker, Git, Clean Architecture, REST API
+
+### Contact
+
+* **Telegram:** [@fedinilya](https://t.me/fedinilya)
+* **Email:** ilya.n.fedin@gmail.com
